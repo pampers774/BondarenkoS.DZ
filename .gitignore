@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.coverage
+htmlcov/
+*.exe
+*.o
+*.obj
+*.dll
+*.log
+.env
+.env.*
