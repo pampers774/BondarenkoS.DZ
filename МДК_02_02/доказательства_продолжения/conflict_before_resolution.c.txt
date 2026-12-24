@@ -1,0 +1,6 @@
+#include <stdio.h>
+<<<<<<< HEAD
+int main(void) { puts("Hello from main"); return 0; }
+=======
+int main(void) { puts("Hello from feature"); return 0; }
+>>>>>>> fix-typo
