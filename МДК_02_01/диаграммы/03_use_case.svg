@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1250" viewBox="0 0 1460 1250"><rect width="100%" height="100%" fill="white"/>
+<text x="730.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Варианты использования: мобильный будильник</text>
+<text x="730.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<rect x="250" y="105" width="1000" height="1085" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="750" y="141.27" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172d3e">Граница приложения</text>
+<ellipse cx="100.0" cy="431.0" rx="16.0" ry="16.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<polyline points="100,447 100,495" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="70,470 130,470" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="100,495 75,532" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="100,495 125,532" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="100" y="565.61" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Пользователь</text>
+<ellipse cx="1350.0" cy="631.0" rx="16.0" ry="16.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<polyline points="1350,647 1350,695" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1320,670 1380,670" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1350,695 1325,732" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1350,695 1375,732" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1350" y="765.61" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Планировщик ОС</text>
+<polyline points="130,470 350,210" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,330" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,450" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,570" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,690" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,810" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,930" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="130,470 350,1050" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="650,210 830,210" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="819.7846890086583,214.08012516354282 830,210 819.7846890086583,205.91987483645718" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="740" y="189.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">«include»</text>
+<polyline points="830,330 750,330 615,235" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="625.7022320318589,237.54209156724426 615,235 621.0060617758868,244.21559666783605" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="755" y="297.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">«extend»</text>
+<polyline points="650,570 830,570" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="819.7846890086583,574.0801251635428 830,570 819.7846890086583,565.9198748364572" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="740" y="549.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">«include»</text>
+<polyline points="650,690 830,690" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="819.7846890086583,694.0801251635428 830,690 819.7846890086583,685.9198748364572" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="740" y="669.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">«include»</text>
+<polyline points="1320,670 1130,570" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1320,670 1130,690" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1320,670 1200,810 650,810" fill="none" stroke="#243746" stroke-width="1.6"/>
+<ellipse cx="500.0" cy="210.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="215.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Создать будильник</text>
+<ellipse cx="500.0" cy="330.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="335.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Изменить будильник</text>
+<ellipse cx="500.0" cy="450.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="455.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Удалить будильник</text>
+<ellipse cx="500.0" cy="570.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="575.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Включить будильник</text>
+<ellipse cx="500.0" cy="690.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="695.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Выключить будильник</text>
+<ellipse cx="500.0" cy="810.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="815.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Обработать наступление времени</text>
+<ellipse cx="500.0" cy="930.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="935.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Остановить сигнал</text>
+<ellipse cx="500.0" cy="1050.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="500.0" y="1055.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Отложить сигнал</text>
+<ellipse cx="980.0" cy="210.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="980.0" y="215.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Проверить настройки</text>
+<ellipse cx="980.0" cy="330.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="980.0" y="335.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Выбрать мелодию</text>
+<ellipse cx="980.0" cy="570.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="980.0" y="575.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Зарегистрировать событие</text>
+<ellipse cx="980.0" cy="690.0" rx="150.0" ry="38.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="980.0" y="695.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Отменить событие</text>
+<text x="995" y="400.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">extend: выбран другой ресурс;</text>
+<text x="995" y="419.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">иначе мелодия по умолчанию</text>
+</svg>

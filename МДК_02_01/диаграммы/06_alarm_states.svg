@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1540" viewBox="0 0 1800 1540"><rect width="100%" height="100%" fill="white"/>
+<text x="900.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Жизненный цикл одноразового будильника</text>
+<text x="900.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<ellipse cx="275.0" cy="105.0" rx="10.0" ry="10.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<polyline points="275,115 275,160" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="270.9198748364572,149.78468900865838 275,160 279.0801251635428,149.78468900865838" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="310" y="144.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T01</text>
+<polyline points="455,240 720,240 720,405" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="715.9198748364572,394.7846890086584 720,405 724.0801251635428,394.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="620" y="301.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T02 включить [время допустимо]</text>
+<text x="620" y="320.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">контекст:=включение; цель:=выбранное</text>
+<text x="620" y="339.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">время;</text>
+<text x="620" y="358.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">ответ:=зарегистрировать(цель)</text>
+<polyline points="770,440 955,440 955,240 1145,240" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1134.7846890086585,244.08012516354282 1145,240 1134.7846890086585,235.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="980" y="325.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T04 [подтверждение]</text>
+<text x="980" y="344.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">записать Ожидает; показать срок</text>
+<polyline points="670,440 300,440 300,1045" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="295.9198748364572,1034.7846890086585 300,1045 304.0801251635428,1034.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="280" y="675.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T05 [явный отказ]</text>
+<text x="280" y="694.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показать Сигнал не назначен</text>
+<polyline points="1320,320 1320,475" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1315.9198748364572,464.7846890086584 1320,475 1324.0801251635428,464.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1490" y="380.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T06 наступилоВремя [актуально]</text>
+<text x="1490" y="399.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">результатЗвука:=воспроизвести()</text>
+<polyline points="1320,545 1320,665" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1315.9198748364572,654.7846890086583 1320,665 1324.0801251635428,654.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1460" y="595.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T07 [звук запущен]</text>
+<text x="1460" y="614.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">записать Звонит</text>
+<polyline points="1375,510 1670,510 1670,1180 1495,1180" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1505.2153109913415,1175.9198748364572 1495,1180 1505.2153109913415,1184.0801251635428" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1655" y="895.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T08 [звук недоступен]</text>
+<text x="1655" y="914.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показать ошибку звука</text>
+<polyline points="1145,735 900,735 900,440 770,440" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="780.2153109913417,435.9198748364572 770,440 780.2153109913417,444.0801251635428" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1000" y="846.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T09 отложить [разрешено]</text>
+<text x="1000" y="865.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">остановить звук; контекст:=откладывание;</text>
+<text x="1000" y="884.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">цель:=сейчас+5мин;</text>
+<text x="1000" y="903.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">ответ:=зарегистрировать(цель)</text>
+<polyline points="480,1110 580,1110 580,510 670,440" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="664.4414761639189,449.49225014228546 670,440 659.4315670716726,443.0509384522545" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="680" y="956.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T11 повторить [откладывание]:</text>
+<text x="680" y="975.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">цель:=сейчас+5мин; зарегистрировать</text>
+<text x="680" y="994.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T12 повторить [включение]:</text>
+<text x="680" y="1013.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">цель:=выбранное время; зарегистрировать</text>
+<polyline points="140,1045 65,1045 65,240 95,240" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="84.78468900865839,244.08012516354282 95,240 84.78468900865839,235.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="120" y="845.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T13 отменить</text>
+<text x="120" y="864.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">записать Отключён</text>
+<polyline points="1495,760 1560,760 1560,125 275,125 275,160" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="270.9198748364572,149.78468900865838 275,160 279.0801251635428,149.78468900865838" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="800" y="106.165" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#172d3e">T14 остановить [одноразовый] / остановитьЗвук()</text>
+<text x="800" y="122.415" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#172d3e">T15 выключить / остановитьЗвук(); отменитьБудущее()</text>
+<polyline points="1145,205 455,205" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="465.2153109913416,200.91987483645718 455,205 465.2153109913416,209.08012516354282" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="820" y="184.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T16 выключить / отменитьБудущее()</text>
+<polyline points="1145,1180 1040,1180 1040,1410 25,1410 25,280 95,280" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="84.78468900865839,284.0801251635428 95,280 84.78468900865839,275.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="680" y="1375.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">T17 остановить или выключить /</text>
+<text x="680" y="1394.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">закрытьОшибку()</text>
+<rect x="95" y="160" width="360" height="160" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="275.0" y="215.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Отключён</text>
+<text x="275.0" y="235.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e"></text>
+<text x="275.0" y="255.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">T03 включить [время недопустимо]</text>
+<text x="275.0" y="275.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">/ показать ошибку; не регистрировать</text>
+<rect x="1145" y="160" width="350" height="160" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1320.0" y="213.735" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Ожидает</text>
+<text x="1320.0" y="234.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e"></text>
+<text x="1320.0" y="256.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Звук выключен.</text>
+<text x="1320.0" y="277.485" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Будущее событие подтверждено.</text>
+<rect x="1145" y="665" width="350" height="160" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1320.0" y="720.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">Звонит</text>
+<text x="1320.0" y="740.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e"></text>
+<text x="1320.0" y="760.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">T10 отложить [запрещено]</text>
+<text x="1320.0" y="780.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">/ объяснить запрет; звук не менять</text>
+<rect x="120" y="1045" width="360" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="300.0" y="1093.735" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Ошибка планирования</text>
+<text x="300.0" y="1114.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e"></text>
+<text x="300.0" y="1136.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Явный отказ. Звук выключен.</text>
+<text x="300.0" y="1157.485" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Новое событие не назначено.</text>
+<rect x="1145" y="1105" width="350" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1320.0" y="1153.735" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Ошибка звука</text>
+<text x="1320.0" y="1174.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e"></text>
+<text x="1320.0" y="1196.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Звук не запущен.</text>
+<text x="1320.0" y="1217.485" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Пользователь предупреждён.</text>
+<polygon points="720,405.0 770.0,440 720,475.0 670.0,440" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="720" y="444.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Q</text>
+<polygon points="1320,475.0 1375.0,510 1320,545.0 1265.0,510" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="1320" y="514.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">A</text>
+<text x="900" y="1479.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Q — выбор после завершения регистрации; A — выбор после попытки запуска звука.</text>
+<text x="900" y="1501.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Это псевдосостояния, не новые устойчивые состояния. Незавершённый эффект раскрыт в sequence diagram.</text>
+</svg>

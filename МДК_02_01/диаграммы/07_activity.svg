@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2140" viewBox="0 0 1600 2140"><rect width="100%" height="100%" fill="white"/>
+<text x="800.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Деятельность: обработка одной команды Отложить</text>
+<text x="800.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<rect x="20" y="90" width="370" height="1985" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<text x="205.0" y="124.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Пользователь</text>
+<rect x="390" y="90" width="720" height="1985" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<text x="750.0" y="124.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Приложение</text>
+<rect x="1110" y="90" width="470" height="1985" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<text x="1345.0" y="124.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Системный планировщик</text>
+<ellipse cx="200.0" cy="160.0" rx="10.0" ry="10.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<polyline points="200,170 200,200" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="195.91987483645718,189.78468900865838 200,200 204.08012516354282,189.78468900865838" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="365,235 700,235 700,270" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,259.7846890086584 700,270 704.0801251635428,259.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="700,330 700,365" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,354.7846890086584 700,365 704.0801251635428,354.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="775,410 950,410 950,445" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="945.9198748364572,434.7846890086584 950,445 954.0801251635428,434.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="850" y="394.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[нет]</text>
+<polyline points="950,515 950,555" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="945.9198748364572,544.7846890086583 950,555 954.0801251635428,544.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="625,410 580,410 580,510" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="575.9198748364572,499.7846890086584 580,510 584.0801251635428,499.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="570" y="464.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[да]</text>
+<polyline points="580,580 580,650 665,650" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="654.7846890086583,654.0801251635428 665,650 654.7846890086583,645.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="700,675 700,715" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,704.7846890086583 700,715 704.0801251635428,704.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="700,785 700,825" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,814.7846890086583 700,825 704.0801251635428,814.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="865,860 1250,860 1250,935" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1245.9198748364572,924.7846890086583 1250,935 1254.0801251635428,924.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1250,1005 1250,1045" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1245.9198748364572,1034.7846890086585 1250,1045 1254.0801251635428,1034.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1115,1080 700,1080 700,1155" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,1144.7846890086585 700,1155 704.0801251635428,1144.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="700,1225 700,1260" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,1249.7846890086585 700,1260 704.0801251635428,1249.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="775,1305 950,1305 950,1365" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="945.9198748364572,1354.7846890086585 950,1365 954.0801251635428,1354.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="925" y="1334.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[подтверждение]</text>
+<polyline points="950,1435 950,1475" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="945.9198748364572,1464.7846890086585 950,1475 954.0801251635428,1464.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="950,1545 950,1590" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="945.9198748364572,1579.7846890086585 950,1590 954.0801251635428,1579.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="625,1305 600,1305 600,1375" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="595.9198748364572,1364.7846890086585 600,1375 604.0801251635428,1364.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="540" y="1344.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[отказ]</text>
+<polyline points="600,1445 600,1485" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="595.9198748364572,1474.7846890086585 600,1485 604.0801251635428,1474.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="460,1520 200,1520 200,1625" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="195.91987483645718,1614.7846890086585 200,1625 204.08012516354282,1614.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="365,1660 700,1660 700,1735" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,1724.7846890086585 700,1735 704.0801251635428,1724.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="625,1780 430,1780 430,650 665,650" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="654.7846890086583,654.0801251635428 665,650 654.7846890086583,645.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="440" y="1834.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[Повторить]</text>
+<polyline points="700,1825 700,1885" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,1874.7846890086585 700,1885 704.0801251635428,1874.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="790" y="1854.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">[Отмена]</text>
+<polyline points="700,1955 700,2010" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="695.9198748364572,1999.7846890086585 700,2010 704.0801251635428,1999.7846890086585" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<rect x="35" y="200" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="200.0" y="240.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A01 Нажать Отложить</text>
+<rect x="535" y="270" width="330" height="60" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="700.0" y="305.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A02 Проверить разрешение</text>
+<rect x="810" y="445" width="280" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="950.0" y="475.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A03 Объяснить запрет; звук не</text>
+<text x="950.0" y="495.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">менять</text>
+<rect x="435" y="510" width="290" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="580.0" y="550.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A04 Остановить звук</text>
+<rect x="535" y="715" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="700.0" y="755.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A05 Вычислить срок: сейчас +5 минут</text>
+<rect x="535" y="825" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="700.0" y="865.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A06 Отправить запрос регистрации</text>
+<rect x="1130" y="935" width="310" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1285.0" y="975.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A07 Обработать запрос</text>
+<rect x="1115" y="1045" width="340" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1285.0" y="1085.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A08 Вернуть подтверждение или отказ</text>
+<rect x="535" y="1155" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="700.0" y="1195.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A09 Получить результат</text>
+<rect x="815" y="1365" width="270" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="950.0" y="1405.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A10 Записать Ожидает</text>
+<rect x="815" y="1475" width="270" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="950.0" y="1505.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A11 Показать подтверждённое</text>
+<text x="950.0" y="1525.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">время</text>
+<rect x="460" y="1375" width="280" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="600.0" y="1415.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A12 Записать Ошибка планирования</text>
+<rect x="460" y="1485" width="280" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="600.0" y="1515.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A13 Сигнал не назначен;</text>
+<text x="600.0" y="1535.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">запросить решение</text>
+<rect x="35" y="1625" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="200.0" y="1665.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A14 Выбрать Повторить или Отмена</text>
+<rect x="535" y="1885" width="330" height="70" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="700.0" y="1925.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">A15 Записать Отключён</text>
+<polygon points="700,365.0 775.0,410 700,455.0 625.0,410" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="700" y="414.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">D1 Разрешено?</text>
+<polygon points="700,625.0 735.0,650 700,675.0 665.0,650" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="700" y="654.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">M</text>
+<polygon points="700,1260.0 775.0,1305 700,1350.0 625.0,1305" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="700" y="1309.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">D2 Успех?</text>
+<polygon points="700,1735.0 775.0,1780 700,1825.0 625.0,1780" fill="white" stroke="#243746" stroke-width="1.6"/>
+<text x="700" y="1784.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">D3 Повторить?</text>
+<ellipse cx="950.0" cy="568.0" rx="13.0" ry="13.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<ellipse cx="950.0" cy="568.0" rx="8.0" ry="8.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<ellipse cx="950.0" cy="1603.0" rx="13.0" ry="13.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<ellipse cx="950.0" cy="1603.0" rx="8.0" ry="8.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<ellipse cx="700.0" cy="2023.0" rx="13.0" ry="13.0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<ellipse cx="700.0" cy="2023.0" rx="8.0" ry="8.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<text x="800" y="2115.61" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">M объединяет первый и повторный маршрут перед новым расчётом; это слияние, не join.</text>
+</svg>

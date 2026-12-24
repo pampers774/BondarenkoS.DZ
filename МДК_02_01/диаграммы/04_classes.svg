@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="1570" viewBox="0 0 1580 1570"><rect width="100%" height="100%" fill="white"/>
+<text x="790.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Классы приложения и проектное уточнение ответственности</text>
+<text x="790.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<rect x="65" y="115" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="365" y="146.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Пользователь</text>
+<polyline points="65,164 665,164" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="192.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-id: UUID</text>
+<text x="79" y="213.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-имя: String</text>
+<text x="79" y="234.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-часовойПояс: String</text>
+<polyline points="65,243 665,243" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="267.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+выбратьБудильник(id)</text>
+<rect x="885" y="115" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1185" y="146.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Расписание</text>
+<polyline points="885,164 1485,164" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="192.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-id: UUID</text>
+<text x="899" y="213.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-владелецId: UUID</text>
+<text x="899" y="234.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-версия: int</text>
+<polyline points="885,243 1485,243" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="267.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+сохранить(будильник): bool</text>
+<text x="899" y="288.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+получить(id): Будильник</text>
+<text x="899" y="309.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+список(): List</text>
+<rect x="65" y="465" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="365" y="496.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Мелодия</text>
+<polyline points="65,514 665,514" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="542.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-id: UUID</text>
+<text x="79" y="563.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-название: String</text>
+<text x="79" y="584.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-ресурс: URI</text>
+<polyline points="65,593 665,593" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="617.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+доступна(): bool</text>
+<rect x="885" y="465" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1185" y="496.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">Будильник</text>
+<polyline points="885,514 1485,514" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="542.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-id: UUID</text>
+<text x="899" y="563.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-время: LocalTime</text>
+<text x="899" y="584.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-дни: Set&lt;Day&gt;</text>
+<text x="899" y="605.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-состояние: Status</text>
+<text x="899" y="626.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-отложитьРазрешено: bool</text>
+<polyline points="885,635 1485,635" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="659.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+задатьНастройки(данные)</text>
+<text x="899" y="680.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+установитьСостояние(status)</text>
+<text x="899" y="701.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+разрешеноОтложить(): bool</text>
+<rect x="65" y="815" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="365" y="846.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">ЭкранБудильника</text>
+<polyline points="65,864 665,864" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="892.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-выбранныйId: UUID</text>
+<text x="79" y="913.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-сообщение: String</text>
+<text x="79" y="934.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-отображаемоеВремя: DateTime</text>
+<polyline points="65,943 665,943" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="967.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+открытьФорму(); +собратьДанные()</text>
+<text x="79" y="988.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+показатьСписок(); +показатьОшибку(text)</text>
+<text x="79" y="1009.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+показатьВремя(t); +запроситьРешение()</text>
+<rect x="885" y="815" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1185" y="846.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">КонтроллерБудильника</text>
+<polyline points="885,864 1485,864" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="892.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-активныйId: UUID</text>
+<text x="899" y="913.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-интервалМинут: int = 5</text>
+<text x="899" y="934.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-занят: bool</text>
+<polyline points="885,943 1485,943" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="967.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+создать(данные); +проверитьНастройки(данные)</text>
+<text x="899" y="988.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+отложить(id); +повторить(id); +отменить(id)</text>
+<text x="899" y="1009.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+вычислитьСрок(сейчас); +включить(id)</text>
+<text x="899" y="1030.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+наступилоВремя(id); +остановить(id)</text>
+<text x="899" y="1051.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+выключить(id)</text>
+<rect x="65" y="1165" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="365" y="1196.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">ЗвуковойСервис</text>
+<polyline points="65,1214 665,1214" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="1242.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-ресурсId: UUID</text>
+<text x="79" y="1263.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-воспроизводится: bool</text>
+<text x="79" y="1284.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-доступРазрешён: bool</text>
+<polyline points="65,1293 665,1293" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="79" y="1317.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+воспроизвести(мелодия): bool</text>
+<text x="79" y="1338.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+остановить(): void</text>
+<rect x="885" y="1165" width="600" height="285" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1185" y="1196.6" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3e">ПланировщикОС</text>
+<polyline points="885,1214 1485,1214" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="1242.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-имяAPI: String</text>
+<text x="899" y="1263.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-доступен: bool</text>
+<text x="899" y="1284.28" text-anchor="start" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#172d3e">-последнийЗапросId: UUID</text>
+<polyline points="885,1293 1485,1293" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="899" y="1317.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+зарегистрировать(id,t): Result</text>
+<text x="899" y="1338.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">+отменить(id): Result</text>
+<polyline points="665,245 885,245" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="690" y="230.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">1</text>
+<text x="858" y="230.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">1</text>
+<polyline points="665,595 885,595" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="690" y="580.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">1</text>
+<text x="858" y="580.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">0..*</text>
+<polyline points="665,945 885,945" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="690" y="930.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">1</text>
+<text x="858" y="930.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">1</text>
+<polygon points="1185,400 1195,415 1185,430 1175,415" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="1185,430 1185,465" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1210" y="444.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">1 / 0..*</text>
+<polyline points="1485,945 1540,945 1540,245 1485,245" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1525" y="599.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">1 : 1</text>
+<polyline points="1185,1100 1185,1165" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1215" y="1134.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">1 : 1</text>
+<polyline points="885,1050 780,1050 780,1290 665,1290" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="745" y="1174.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">1 : 1</text>
+<polyline points="1030,815 1030,750" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="1034.0801251635428,760.2153109913417 1030,750 1025.9198748364572,760.2153109913417" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polyline points="885,980 710,980 710,610 665,610" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="675.2153109913417,605.9198748364572 665,610 675.2153109913417,614.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="790" y="1504.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">◆ Композиция: записи принадлежат расписанию. Мелодия — независимый ресурс.</text>
+<text x="790" y="1526.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">ПланировщикОС — внешний адаптер; пунктир — временная зависимость.</text>
+</svg>

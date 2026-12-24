@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1774" viewBox="0 0 1780 1774"><rect width="100%" height="100%" fill="white"/>
+<text x="890.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Дополнительно: формирование и экспорт отчёта о расходах</text>
+<text x="890.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<rect x="65.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="170.0" y="132.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Пользователь</text>
+<polyline points="170.0,156 170.0,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="308.33333333333337" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="413.33333333333337" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">форма:</text>
+<text x="413.33333333333337" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">ФормаОтчёта</text>
+<polyline points="413.33333333333337,156 413.33333333333337,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="551.6666666666667" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="656.6666666666667" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">сервис:</text>
+<text x="656.6666666666667" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">СервисОтчётов</text>
+<polyline points="656.6666666666667,156 656.6666666666667,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="795.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="900.0" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">репозиторий:</text>
+<text x="900.0" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">РепозиторийОпераций</text>
+<polyline points="900.0,156 900.0,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="1038.3333333333335" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1143.3333333333335" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">калькулятор:</text>
+<text x="1143.3333333333335" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">КалькуляторИтогов</text>
+<polyline points="1143.3333333333335,156 1143.3333333333335,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="1281.6666666666667" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1386.6666666666667" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">экспортёр:</text>
+<text x="1386.6666666666667" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Экспортёр</text>
+<polyline points="1386.6666666666667,156 1386.6666666666667,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="1525.0" y="1034" width="210" height="46" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1630.0" y="1052.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">отчёт:</text>
+<text x="1630.0" y="1070.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Отчёт</text>
+<polyline points="1630.0,1080 1630.0,1694" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="170.0,235 413.33333333333337,235" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.1180223419918,239.08012516354282 413.33333333333337,235 403.1180223419918,230.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="291.6666666666667" y="209.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">выбратьПериод(начало, конец)</text>
+<polyline points="170.0,300 413.33333333333337,300" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.1180223419918,304.0801251635428 413.33333333333337,300 403.1180223419918,295.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="291.6666666666667" y="274.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Сформировать</text>
+<polyline points="413.33333333333337,365 656.6666666666667,365" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="646.4513556753251,369.0801251635428 656.6666666666667,365 646.4513556753251,360.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="535.0" y="339.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сформировать(начало, конец)</text>
+<polyline points="656.6666666666667,430 900.0,430" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="889.7846890086583,434.0801251635428 900.0,430 889.7846890086583,425.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="778.3333333333334" y="404.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">получитьРасходы(начало, конец)</text>
+<polyline points="900.0,498 656.6666666666667,498" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="666.8819776580084,493.9198748364572 656.6666666666667,498 666.8819776580084,502.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="778.3333333333334" y="462.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">операции за включительный</text>
+<text x="778.3333333333334" y="480.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">период</text>
+<text x="48" y="534.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">alt [операций нет]</text>
+<polyline points="656.6666666666667,611 413.33333333333337,611" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="423.54864432467497,606.9198748364572 413.33333333333337,611 423.54864432467497,615.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="535.0" y="585.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Данных за период нет</text>
+<polyline points="413.33333333333337,676 170.0,676" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="180.21531099134162,671.9198748364572 170.0,676 180.21531099134162,680.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="291.6666666666667" y="650.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показать сообщение</text>
+<polyline points="35,691 1750,691" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="53" y="717.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">else [операции есть]</text>
+<polyline points="656.6666666666667,789 1143.3333333333335,789" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1133.118022341992,793.0801251635428 1143.3333333333335,789 1133.118022341992,784.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="900.0000000000001" y="763.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">рассчитать(операции)</text>
+<text x="61" y="825.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">loop [для каждой операции расхода]</text>
+<polyline points="1143.3333333333335,897 1218.3333333333335,897 1218.3333333333335,918 1143.3333333333335,918" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1153.548644324675,913.9198748364572 1143.3333333333335,918 1153.548644324675,922.0801251635428" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1263.3333333333335" y="869.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">итог := итог +</text>
+<text x="1263.3333333333335" y="887.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">операция.сумма</text>
+<rect x="43" y="804" width="1707" height="119" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<polyline points="1143.3333333333335,992 656.6666666666667,992" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="666.8819776580084,987.9198748364572 656.6666666666667,992 666.8819776580084,996.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="900.0000000000001" y="966.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">общая сумма</text>
+<polyline points="656.6666666666667,1057 1525.0,1057" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1514.7846890086585,1061.0801251635428 1525.0,1057 1514.7846890086585,1052.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1090.8333333333335" y="1031.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">создать(период, операции, итог)</text>
+<polyline points="1630.0,1122 656.6666666666667,1122" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="666.8819776580084,1117.9198748364572 656.6666666666667,1122 666.8819776580084,1126.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1143.3333333333335" y="1096.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">готовый отчёт</text>
+<polyline points="656.6666666666667,1187 413.33333333333337,1187" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="423.54864432467497,1182.9198748364572 413.33333333333337,1187 423.54864432467497,1191.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="535.0" y="1161.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показать(готовый отчёт)</text>
+<polyline points="413.33333333333337,1252 170.0,1252" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="180.21531099134162,1247.9198748364572 170.0,1252 180.21531099134162,1256.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="291.6666666666667" y="1226.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">период и итог расходов</text>
+<text x="61" y="1288.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">opt [пользователь запросил экспорт]</text>
+<polyline points="170.0,1365 413.33333333333337,1365" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.1180223419918,1369.0801251635428 413.33333333333337,1365 403.1180223419918,1360.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="291.6666666666667" y="1339.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Экспортировать</text>
+<polyline points="413.33333333333337,1430 656.6666666666667,1430" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="646.4513556753251,1434.0801251635428 656.6666666666667,1430 646.4513556753251,1425.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="535.0" y="1404.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">экспортировать(отчёт)</text>
+<polyline points="656.6666666666667,1495 1386.6666666666667,1495" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1376.4513556753252,1499.0801251635428 1386.6666666666667,1495 1376.4513556753252,1490.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1021.6666666666667" y="1469.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">экспортировать(готовый отчёт)</text>
+<polyline points="1386.6666666666667,1560 656.6666666666667,1560" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="666.8819776580084,1555.9198748364572 656.6666666666667,1560 666.8819776580084,1564.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="1021.6666666666667" y="1534.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">результат и путь файла</text>
+<polyline points="656.6666666666667,1625 413.33333333333337,1625" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="423.54864432467497,1620.9198748364572 413.33333333333337,1625 423.54864432467497,1629.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="535.0" y="1599.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показать результат экспорта</text>
+<rect x="43" y="1267" width="1707" height="376" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<rect x="30" y="513" width="1720" height="1152" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+</svg>

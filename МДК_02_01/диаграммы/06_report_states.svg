@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1050" viewBox="0 0 1460 1050"><rect width="100%" height="100%" fill="white"/>
+<text x="730.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Дополнительно: жизненный цикл отчёта о расходах</text>
+<text x="730.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<ellipse cx="150.0" cy="180.0" rx="10.0" ry="10.0" fill="#243746" stroke="#243746" stroke-width="1.7"/>
+<polyline points="160,180 245,180" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="234.78468900865838,184.08012516354282 245,180 234.78468900865838,175.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<polyline points="575,180 885,180" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="874.7846890086583,184.08012516354282 885,180 874.7846890086583,175.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="730" y="154.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сформировать / начатьРасчёт()</text>
+<polyline points="1050,250 1050,405" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1045.9198748364572,394.7846890086584 1050,405 1054.0801251635428,394.7846890086584" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1090" y="334.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">расчётЗавершён / сохранитьРезультат()</text>
+<polyline points="885,210 700,210 700,675 575,675" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="585.2153109913417,670.9198748364572 575,675 585.2153109913417,679.0801251635428" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="700" y="514.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сбойРасчёта / показатьОшибку()</text>
+<polyline points="1050,110 1050,90 410,90 410,110" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="405.9198748364572,99.78468900865839 410,110 414.0801251635428,99.78468900865839" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="750" y="114.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">отменить / отменитьРасчёт()</text>
+<polyline points="575,675 795,675 795,180 885,180" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="874.7846890086583,184.08012516354282 885,180 874.7846890086583,175.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="800" y="594.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">повторить / начатьРасчёт()</text>
+<polyline points="245,675 170,675 170,230 245,230" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="234.78468900865838,234.08012516354282 245,230 234.78468900865838,225.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="180" y="444.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">отменить / очиститьОшибку()</text>
+<polyline points="1215,480 1330,480 1330,180 1215,180" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1225.2153109913415,175.91987483645718 1215,180 1225.2153109913415,184.08012516354282" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1330" y="335.575" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сформироватьЗаново</text>
+<text x="1330" y="354.325" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">/ начатьРасчёт()</text>
+<polyline points="1050,555 1050,745" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1045.9198748364572,734.7846890086583 1050,745 1054.0801251635428,734.7846890086583" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1080" y="654.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">экспортировать / начатьЭкспорт()</text>
+<polyline points="885,820 840,820 840,480 885,480" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="874.7846890086583,484.0801251635428 885,480 874.7846890086583,475.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="720" y="876.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">экспортЗавершён / показатьФайл()</text>
+<text x="720" y="894.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сбойЭкспорта / показатьОшибкуЭкспорта()</text>
+<text x="720" y="913.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">отменить / отменитьЭкспорт()</text>
+<rect x="245" y="110" width="330" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="410.0" y="191.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#172d3e">Не сформирован</text>
+<rect x="885" y="110" width="330" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1050.0" y="191.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#172d3e">Формируется</text>
+<rect x="885" y="405" width="330" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1050.0" y="486.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#172d3e">Готов</text>
+<rect x="245" y="600" width="330" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="410.0" y="681.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#172d3e">Ошибка</text>
+<rect x="885" y="745" width="330" height="150" rx="12" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1050.0" y="826.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#172d3e">Экспортируется</text>
+<text x="730" y="994.985" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Экспорт не меняет готовый расчёт. Отменённый расчёт не принимается.</text>
+<text x="730" y="1016.235" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#172d3e">Повторный экспорт до завершения текущего не разрешён.</text>
+</svg>

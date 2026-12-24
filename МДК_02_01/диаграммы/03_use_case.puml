@@ -1,0 +1,39 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam monochrome true
+left to right direction
+actor "Пользователь" as U
+actor "Системный планировщик ОС" as OS
+rectangle "Мобильное приложение-будильник" {
+ usecase "Создать будильник" as Create
+ usecase "Проверить настройки" as Validate
+ usecase "Выбрать мелодию" as Melody
+ usecase "Изменить будильник" as Edit
+ usecase "Удалить будильник" as Delete
+ usecase "Включить будильник" as Enable
+ usecase "Зарегистрировать событие" as Register
+ usecase "Выключить будильник" as Disable
+ usecase "Отменить событие" as Cancel
+ usecase "Обработать наступление времени" as Ring
+ usecase "Остановить сигнал" as Stop
+ usecase "Отложить сигнал" as Snooze
+}
+U -- Create
+U -- Edit
+U -- Delete
+U -- Enable
+U -- Disable
+U -- Ring
+U -- Stop
+U -- Snooze
+Create ..> Validate : <<include>>
+Melody ..> Create : <<extend>>
+Enable ..> Register : <<include>>
+Disable ..> Cancel : <<include>>
+OS -- Register
+OS -- Cancel
+OS -- Ring
+note right of Melody : Условие extend: выбрана другая мелодия
+@enduml

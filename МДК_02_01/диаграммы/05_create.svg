@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="2065" viewBox="0 0 1540 2065"><rect width="100%" height="100%" fill="white"/>
+<text x="770.0" y="42.92" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172d3e">Создание нового будильника: основной путь и отказы</text>
+<text x="770.0" y="68.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Локальная геометрическая визуализация; не рендер PlantUML</text>
+<rect x="65.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="170.0" y="132.62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Пользователь</text>
+<polyline points="170.0,156 170.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="309.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="414.0" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">экран:</text>
+<text x="414.0" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">ЭкранБудильника</text>
+<polyline points="414.0,156 414.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="553.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="658.0" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">контроллер:</text>
+<text x="658.0" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">КонтроллерБудильника</text>
+<polyline points="658.0,156 658.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="797.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="902.0" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">мелодия:</text>
+<text x="902.0" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Мелодия</text>
+<polyline points="902.0,156 902.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="1041.0" y="100" width="210" height="56" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1146.0" y="123.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">расписание:</text>
+<text x="1146.0" y="141.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Расписание</text>
+<polyline points="1146.0,156 1146.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="1285.0" y="1206" width="210" height="46" rx="0" fill="white" stroke="#243746" stroke-width="1.7"/>
+<text x="1390.0" y="1224.87" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">будильник:</text>
+<text x="1390.0" y="1242.37" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="400" fill="#172d3e">Будильник</text>
+<polyline points="1390.0,1252 1390.0,1985" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="170.0,235 414.0,235" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.7846890086584,239.08012516354282 414.0,235 403.7846890086584,230.91987483645718" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="209.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Добавить будильник</text>
+<polyline points="414.0,300 170.0,300" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="180.21531099134162,295.9198748364572 170.0,300 180.21531099134162,304.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="274.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">открытьФорму()</text>
+<polyline points="170.0,365 414.0,365" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.7846890086584,369.0801251635428 414.0,365 403.7846890086584,360.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="339.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">задать время и дни</text>
+<text x="48" y="401.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">opt [выбрана нестандартная мелодия]</text>
+<polyline points="170.0,478 414.0,478" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.7846890086584,482.0801251635428 414.0,478 403.7846890086584,473.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="452.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">выбрать мелодию</text>
+<polyline points="414.0,543 658.0,543" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="647.7846890086583,547.0801251635428 658.0,543 647.7846890086583,538.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="517.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">передать выбранный ресурс</text>
+<polyline points="658.0,608 902.0,608" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="891.7846890086583,612.0801251635428 902.0,608 891.7846890086583,603.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="780.0" y="582.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">доступна()</text>
+<polyline points="902.0,673 658.0,673" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="668.2153109913417,668.9198748364572 658.0,673 668.2153109913417,677.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="780.0" y="647.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">доступность ресурса</text>
+<rect x="30" y="380" width="1480" height="311" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<polyline points="170.0,760 414.0,760" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="403.7846890086584,764.0801251635428 414.0,760 403.7846890086584,755.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="734.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Сохранить</text>
+<polyline points="414.0,825 658.0,825" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="647.7846890086583,829.0801251635428 658.0,825 647.7846890086583,820.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="799.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">создать(собранные данные)</text>
+<polyline points="658.0,882 733.0,882 733.0,903 658.0,903" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="668.2153109913417,898.9198748364572 658.0,903 668.2153109913417,907.0801251635428" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="778.0" y="864.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">проверитьНастройки(данные)</text>
+<text x="48" y="926.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">alt [время не выбрано]</text>
+<polyline points="658.0,1003 414.0,1003" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="424.2153109913416,998.9198748364572 414.0,1003 424.2153109913416,1007.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="977.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показатьОшибку(Выберите время)</text>
+<polyline points="35,1018 1510,1018" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="53" y="1044.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">else [время выбрано, но настройки недопустимы]</text>
+<polyline points="658.0,1116 414.0,1116" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="424.2153109913416,1111.9198748364572 414.0,1116 424.2153109913416,1120.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="1090.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показатьОшибку(причина)</text>
+<polyline points="35,1131 1510,1131" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="53" y="1157.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">else [время выбрано и настройки допустимы]</text>
+<polyline points="658.0,1229 1285.0,1229" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1274.7846890086585,1233.0801251635428 1285.0,1229 1274.7846890086585,1224.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="971.5" y="1203.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">создать отключённый объект</text>
+<polyline points="658.0,1294 1390.0,1294" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1379.7846890086585,1298.0801251635428 1390.0,1294 1379.7846890086585,1289.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="1024.0" y="1268.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">задатьНастройки(время, дни, мелодия)</text>
+<polyline points="658.0,1359 1146.0,1359" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1135.7846890086585,1363.0801251635428 1146.0,1359 1135.7846890086585,1354.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="902.0" y="1333.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сохранить(будильник)</text>
+<polyline points="1146.0,1424 658.0,1424" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="668.2153109913417,1419.9198748364572 658.0,1424 668.2153109913417,1428.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="902.0" y="1398.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">результат сохранения</text>
+<text x="61" y="1460.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">alt [сохранено]</text>
+<polyline points="658.0,1537 1146.0,1537" fill="none" stroke="#243746" stroke-width="1.6"/>
+<polygon points="1135.7846890086585,1541.0801251635428 1146.0,1537 1135.7846890086585,1532.9198748364572" fill="#243746" stroke="#243746" stroke-width="1.6"/>
+<text x="902.0" y="1511.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">список()</text>
+<polyline points="1146.0,1602 658.0,1602" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="668.2153109913417,1597.9198748364572 658.0,1602 668.2153109913417,1606.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="902.0" y="1576.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">актуальный список</text>
+<polyline points="658.0,1670 414.0,1670" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="424.2153109913416,1665.9198748364572 414.0,1670 424.2153109913416,1674.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="1634.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показатьСписок(новая запись</text>
+<text x="536.0" y="1652.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">отключена)</text>
+<polyline points="414.0,1735 170.0,1735" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="180.21531099134162,1730.9198748364572 170.0,1735 180.21531099134162,1739.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="1709.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">новый будильник в списке</text>
+<polyline points="48,1750 1510,1750" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="66" y="1776.95" text-anchor="start" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#172d3e">else [отказ хранения]</text>
+<polyline points="658.0,1851 414.0,1851" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="424.2153109913416,1846.9198748364572 414.0,1851 424.2153109913416,1855.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="536.0" y="1815.075" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">показатьОшибку(Не удалось</text>
+<text x="536.0" y="1833.825" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">сохранить)</text>
+<polyline points="414.0,1916 170.0,1916" fill="none" stroke="#243746" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline points="180.21531099134162,1911.9198748364572 170.0,1916 180.21531099134162,1920.0801251635428" fill="none" stroke="#243746" stroke-width="1.6"/>
+<text x="292.0" y="1890.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">нет подтверждения сохранения</text>
+<rect x="43" y="1439" width="1467" height="495" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<rect x="30" y="905" width="1480" height="1051" rx="0" fill="none" stroke="#243746" stroke-width="1.7"/>
+<text x="770.0" y="2014.95" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#172d3e">Без явного выбора: мелодия по умолчанию</text>
+</svg>
