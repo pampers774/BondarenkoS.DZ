@@ -1,0 +1,4 @@
+$ file arithmetic.o
+arithmetic.o: x86-64 COFF object file, no line number info, not stripped, 7 sections, symbol offset=0x464, 23 symbols, 1st section name ".text", 2nd section name ".data"
+
+Код возврата: 0
