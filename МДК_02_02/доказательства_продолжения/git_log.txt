@@ -1,0 +1,19 @@
+*   1a1554c Merge sprint history task
+|\  
+| * 41e0b2f Add calculation history with unit tests
+|/  
+*   ac5a279 Merge sprint power task
+|\  
+| * d87924c Add power operation with unit tests
+|/  
+*   ba57924 Resolve greeting conflict with a consistent message
+|\  
+| * 504868d Change greeting in feature branch
+* | 13fbd23 Change the same greeting in main
+|/  
+| * eae0285 Try an experimental greeting
+|/  
+* 6a5c5a4 Reject unknown operations
+* 30d9f48 Handle invalid numeric input
+* c065354 Handle division by zero
+* 0839191 Add basic calculator
