@@ -1,0 +1,202 @@
+$ git init -b main
+Initialized empty Git repository in D:/домашка/git_practice_actual_v2/.git/
+Exit code: 0
+
+$ git config --local user.name pampers774
+Exit code: 0
+
+$ git config --local user.email 231603803+pampers774@users.noreply.github.com
+Exit code: 0
+
+$ git add calculator.py hello.py hello.c .gitignore
+Exit code: 0
+
+$ git commit -m Add basic calculator
+[main (root-commit) 0839191] Add basic calculator
+ 4 files changed, 21 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 calculator.py
+ create mode 100644 hello.c
+ create mode 100644 hello.py
+Exit code: 0
+
+$ git add calculator.py hello.py hello.c .gitignore
+Exit code: 0
+
+$ git commit -m Handle division by zero
+[main c065354] Handle division by zero
+ 1 file changed, 4 insertions(+), 1 deletion(-)
+Exit code: 0
+
+$ git add calculator.py hello.py hello.c .gitignore
+Exit code: 0
+
+$ git commit -m Handle invalid numeric input
+[main 30d9f48] Handle invalid numeric input
+ 1 file changed, 6 insertions(+), 2 deletions(-)
+Exit code: 0
+
+$ git add calculator.py hello.py hello.c .gitignore
+Exit code: 0
+
+$ git commit -m Reject unknown operations
+[main 6a5c5a4] Reject unknown operations
+ 1 file changed, 3 insertions(+)
+Exit code: 0
+
+$ git switch -c experiment
+Switched to a new branch 'experiment'
+Exit code: 0
+
+$ git add hello.py
+Exit code: 0
+
+$ git commit -m Try an experimental greeting
+[experiment eae0285] Try an experimental greeting
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Exit code: 0
+
+$ git switch main
+Switched to branch 'main'
+Exit code: 0
+
+CHECK: main greeting unchanged; experimental change absent.
+
+$ git switch experiment
+Switched to branch 'experiment'
+Exit code: 0
+
+CHECK: experiment greeting present.
+
+$ git switch main
+Switched to branch 'main'
+Exit code: 0
+
+$ git switch -c fix-typo
+Switched to a new branch 'fix-typo'
+Exit code: 0
+
+$ git add hello.c
+Exit code: 0
+
+$ git commit -m Change greeting in feature branch
+[fix-typo 504868d] Change greeting in feature branch
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Exit code: 0
+
+$ git switch main
+Switched to branch 'main'
+Exit code: 0
+
+$ git add hello.c
+Exit code: 0
+
+$ git commit -m Change the same greeting in main
+[main 13fbd23] Change the same greeting in main
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Exit code: 0
+
+$ git merge fix-typo
+Auto-merging hello.c
+CONFLICT (content): Merge conflict in hello.c
+Automatic merge failed; fix conflicts and then commit the result.
+Exit code: 1
+
+CHECK: real conflict markers exist before manual resolution.
+
+$ git add hello.c
+Exit code: 0
+
+$ git commit -m Resolve greeting conflict with a consistent message
+[main ba57924] Resolve greeting conflict with a consistent message
+Exit code: 0
+
+$ git switch -c feature/power
+Switched to a new branch 'feature/power'
+Exit code: 0
+
+$ git add advanced.py test_advanced.py
+Exit code: 0
+
+$ git commit -m Add power operation with unit tests
+[feature/power d87924c] Add power operation with unit tests
+ 2 files changed, 12 insertions(+)
+ create mode 100644 advanced.py
+ create mode 100644 test_advanced.py
+Exit code: 0
+
+$ git switch main
+Switched to branch 'main'
+Exit code: 0
+
+$ git merge --no-ff feature/power -m Merge sprint power task
+Merge made by the 'ort' strategy.
+ advanced.py      |  2 ++
+ test_advanced.py | 10 ++++++++++
+ 2 files changed, 12 insertions(+)
+ create mode 100644 advanced.py
+ create mode 100644 test_advanced.py
+Exit code: 0
+
+$ git switch -c feature/history
+Switched to a new branch 'feature/history'
+Exit code: 0
+
+$ git add history.py test_history.py
+Exit code: 0
+
+$ git commit -m Add calculation history with unit tests
+[feature/history 41e0b2f] Add calculation history with unit tests
+ 2 files changed, 21 insertions(+)
+ create mode 100644 history.py
+ create mode 100644 test_history.py
+Exit code: 0
+
+$ git switch main
+Switched to branch 'main'
+Exit code: 0
+
+$ git merge --no-ff feature/history -m Merge sprint history task
+Merge made by the 'ort' strategy.
+ history.py      |  9 +++++++++
+ test_history.py | 12 ++++++++++++
+ 2 files changed, 21 insertions(+)
+ create mode 100644 history.py
+ create mode 100644 test_history.py
+Exit code: 0
+
+$ python -m unittest discover -v
+test_negative_exponent (test_advanced.PowerTests.test_negative_exponent) ... ok
+test_power (test_advanced.PowerTests.test_power) ... ok
+test_add (test_history.HistoryTests.test_add) ... ok
+test_empty (test_history.HistoryTests.test_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+
+$ git log --all --graph --oneline
+*   1a1554c Merge sprint history task
+|\  
+| * 41e0b2f Add calculation history with unit tests
+|/  
+*   ac5a279 Merge sprint power task
+|\  
+| * d87924c Add power operation with unit tests
+|/  
+*   ba57924 Resolve greeting conflict with a consistent message
+|\  
+| * 504868d Change greeting in feature branch
+* | 13fbd23 Change the same greeting in main
+|/  
+| * eae0285 Try an experimental greeting
+|/  
+* 6a5c5a4 Reject unknown operations
+* 30d9f48 Handle invalid numeric input
+* c065354 Handle division by zero
+* 0839191 Add basic calculator
+Exit code: 0
+
+$ git status --porcelain
+Exit code: 0

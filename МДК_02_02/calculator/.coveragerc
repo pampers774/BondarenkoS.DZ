@@ -1,7 +1,7 @@
 [run]
 branch = True
-source = calculator
+source = calculator,division_case
 
 [report]
 show_missing = True
-fail_under = 80
+fail_under = 90
