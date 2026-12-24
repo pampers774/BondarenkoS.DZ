@@ -1,0 +1,8 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ [WORKSPACE]\МДК_02_02\02\arithmetic.exe
+First number: Second number: Sum: 10
+Difference: 6
+Product: 16
+
+Код возврата: 0

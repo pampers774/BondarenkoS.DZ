@@ -1,0 +1,12 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ gcc -Wall arithmetic_error.c -o broken.exe
+arithmetic_error.c: In function 'main':
+arithmetic_error.c:5:29: error: expected ';' before 'if'
+    5 |     printf("First number: ")
+      |                             ^
+      |                             ;
+    6 |     if (scanf("%lf", &a) != 1) {
+      |     ~~                       
+
+Код возврата: 1

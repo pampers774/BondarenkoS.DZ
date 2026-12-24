@@ -1,0 +1,33 @@
+--- before/calculator.py
++++ after/calculator.py
+@@ -51,14 +51,19 @@
+     return value
+ 
+ 
++def format_result(value):
++    """Общее форматирование результата без изменения интерфейса."""
++    return f"Результат: {value}"
++
++
+ def show_sum(a, b):
+     """Учебный публичный интерфейс для демонстрации рефакторинга."""
+-    return f"Результат: {add(a, b)}"
++    return format_result(add(a, b))
+ 
+ 
+ def show_division(a, b):
+     """Сохранить формат строки и исключения divide."""
+-    return f"Результат: {divide(a, b)}"
++    return format_result(divide(a, b))
+ 
+ 
+ def run(input_fn=input, output_fn=print):
+@@ -79,7 +84,7 @@
+             value = calculate(a, b, operation)
+             line = f"{a} {operation} {b} = {value}"
+             history.append(line)
+-            output_fn(f"Результат: {value}")
++            output_fn(format_result(value))
+         except ZeroDivisionError:
+             output_fn("Ошибка: деление на ноль недопустимо")
+         except (ValueError, OverflowError) as error:

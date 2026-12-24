@@ -1,0 +1,27 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+int main(void) {
+    double a, b;
+    printf("First number: ");
+    if (scanf("%lf", &a) != 1) {
+        fprintf(
+# 7 "arithmetic.c" 3
+               (__acrt_iob_func(2))
+# 7 "arithmetic.c"
+                     , "Invalid first number\n");
+        return 1;
+    }
+    printf("Second number: ");
+    if (scanf("%lf", &b) != 1) {
+        fprintf(
+# 12 "arithmetic.c" 3
+               (__acrt_iob_func(2))
+# 12 "arithmetic.c"
+                     , "Invalid second number\n");
+        return 1;
+    }
+    printf("Sum: %.10g\n", a + b);
+    printf("Difference: %.10g\n", a - b);
+    printf("Product: %.10g\n", a * b);
+    return 0;
+}

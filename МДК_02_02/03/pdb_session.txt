@@ -1,0 +1,13 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ [LOCAL_PATH] debug_python.py
+a: b: > [WORKSPACE]\мдк_02_02\03\debug_python.py(4)<module>()
+-> print("Sum:", a + b)
+(Pdb) 8.0
+(Pdb) 2.0
+(Pdb) Sum: 10.0
+--Return--
+> [WORKSPACE]\мдк_02_02\03\debug_python.py(4)<module>()->None
+-> print("Sum:", a + b)
+(Pdb) 
+Код возврата: 0

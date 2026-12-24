@@ -1,0 +1,22 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ gdb --batch -ex "file debug.exe" -ex "break main" -ex "run < debug_input.txt" -ex next -ex next -ex next -ex "print a" -ex next -ex next -ex "print b" -ex continue
+Breakpoint 1 at 0x14000176d: file arithmetic_fixed.c, line 5.
+[New Thread 8924.0x6f4 (id 2)]
+
+Thread 1 hit Breakpoint 1, main () at arithmetic_fixed.c:5
+5	    printf("First number: ");
+6	    if (scanf("%lf", &a) != 1) {
+10	    printf("Second number: ");
+11	    if (scanf("%lf", &b) != 1) {
+$1 = 8
+15	    printf("Sum: %.10g\n", a + b);
+16	    printf("Difference: %.10g\n", a - b);
+$2 = 2
+First number: Second number: Sum: 10
+Difference: 6
+Product: 16
+[Thread 8924.0x6f4 (id 2) exited with code 0]
+[Inferior 1 (process 8924) exited normally]
+
+Код возврата: 0

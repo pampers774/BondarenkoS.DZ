@@ -1,0 +1,11 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ objdump -f arithmetic.o
+
+arithmetic.o:     file format pe-x86-64
+architecture: i386:x86-64, flags 0x00000039:
+HAS_RELOC, HAS_DEBUG, HAS_SYMS, HAS_LOCALS
+start address 0x0000000000000000
+
+
+Код возврата: 0

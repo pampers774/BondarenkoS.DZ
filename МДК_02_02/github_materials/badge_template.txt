@@ -1,0 +1,5 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+![Python CI](https://github.com/OWNER/REPOSITORY/actions/workflows/python-ci.yml/badge.svg)
+
+Шаблон: OWNER и REPOSITORY нужно заменить после выбора настоящего репозитория.

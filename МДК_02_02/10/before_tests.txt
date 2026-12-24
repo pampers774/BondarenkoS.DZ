@@ -1,0 +1,44 @@
+Публичная копия журнала: локальные пути/контактные данные скрыты; результаты не изменены.
+
+$ [LOCAL_PATH] -m unittest discover -v
+test_fractional_division (test_division_contract.DivisionContractTests.test_fractional_division) ... ok
+test_integer_division (test_division_contract.DivisionContractTests.test_integer_division) ... ok
+test_negative_numerator (test_division_contract.DivisionContractTests.test_negative_numerator) ... ok
+test_negative_zero_divisor (test_division_contract.DivisionContractTests.test_negative_zero_divisor) ... FAIL
+test_zero_by_zero (test_division_contract.DivisionContractTests.test_zero_by_zero) ... FAIL
+test_zero_divisor (test_division_contract.DivisionContractTests.test_zero_divisor) ... FAIL
+test_zero_numerator (test_division_contract.DivisionContractTests.test_zero_numerator) ... ok
+
+======================================================================
+FAIL: test_negative_zero_divisor (test_division_contract.DivisionContractTests.test_negative_zero_divisor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[WORKSPACE]\МДК_02_02\10\before\test_division_contract.py", line 29, in test_negative_zero_divisor
+    with self.assertRaises(ZeroDivisionError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ZeroDivisionError not raised
+
+======================================================================
+FAIL: test_zero_by_zero (test_division_contract.DivisionContractTests.test_zero_by_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[WORKSPACE]\МДК_02_02\10\before\test_division_contract.py", line 25, in test_zero_by_zero
+    with self.assertRaises(ZeroDivisionError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ZeroDivisionError not raised
+
+======================================================================
+FAIL: test_zero_divisor (test_division_contract.DivisionContractTests.test_zero_divisor)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[WORKSPACE]\МДК_02_02\10\before\test_division_contract.py", line 21, in test_zero_divisor
+    with self.assertRaises(ZeroDivisionError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ZeroDivisionError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=3)
+
+Код возврата: 1
