@@ -1,0 +1,60 @@
+$ python -m flake8 .
+
+Exit code: 0
+
+$ python -m coverage run -m unittest discover -v
+test_add (test_calculator.ArithmeticTests.test_add) ... ok
+test_dispatch (test_calculator.ArithmeticTests.test_dispatch) ... ok
+test_multiply (test_calculator.ArithmeticTests.test_multiply) ... ok
+test_power (test_calculator.ArithmeticTests.test_power) ... ok
+test_power_negative_exponent (test_calculator.ArithmeticTests.test_power_negative_exponent) ... ok
+test_power_zero_exponent (test_calculator.ArithmeticTests.test_power_zero_exponent) ... ok
+test_power_zero_negative_exponent (test_calculator.ArithmeticTests.test_power_zero_negative_exponent) ... ok
+test_subtract (test_calculator.ArithmeticTests.test_subtract) ... ok
+test_unknown_operation (test_calculator.ArithmeticTests.test_unknown_operation) ... ok
+test_calculation_and_history (test_calculator.CLITests.test_calculation_and_history) ... ok
+test_end_of_input (test_calculator.CLITests.test_end_of_input) ... ok
+test_errors_do_not_stop_loop (test_calculator.CLITests.test_errors_do_not_stop_loop) ... ok
+test_interrupt (test_calculator.CLITests.test_interrupt) ... ok
+test_overflow (test_calculator.CLITests.test_overflow) ... ok
+test_quit (test_calculator.CLITests.test_quit) ... ok
+test_decimal_comma (test_calculator.InputTests.test_decimal_comma) ... ok
+test_decimal_dot (test_calculator.InputTests.test_decimal_dot) ... ok
+test_empty (test_calculator.InputTests.test_empty) ... ok
+test_integer (test_calculator.InputTests.test_integer) ... ok
+test_nonfinite (test_calculator.InputTests.test_nonfinite) ... ok
+test_text (test_calculator.InputTests.test_text) ... ok
+test_show_division (test_calculator.PresentationTests.test_show_division) ... ok
+test_show_division_zero (test_calculator.PresentationTests.test_show_division_zero) ... ok
+test_show_sum (test_calculator.PresentationTests.test_show_sum) ... ok
+test_fractional_division (test_division_case.EducationalDivisionTests.test_fractional_division) ... ok
+test_integer_division (test_division_case.EducationalDivisionTests.test_integer_division) ... ok
+test_negative_numerator (test_division_case.EducationalDivisionTests.test_negative_numerator) ... ok
+test_negative_zero_divisor (test_division_case.EducationalDivisionTests.test_negative_zero_divisor) ... ok
+test_zero_by_zero (test_division_case.EducationalDivisionTests.test_zero_by_zero) ... ok
+test_zero_divisor (test_division_case.EducationalDivisionTests.test_zero_divisor) ... ok
+test_zero_numerator (test_division_case.EducationalDivisionTests.test_zero_numerator) ... ok
+test_fractional_division (test_division_contract.DivisionContractTests.test_fractional_division) ... ok
+test_integer_division (test_division_contract.DivisionContractTests.test_integer_division) ... ok
+test_negative_numerator (test_division_contract.DivisionContractTests.test_negative_numerator) ... ok
+test_negative_zero_divisor (test_division_contract.DivisionContractTests.test_negative_zero_divisor) ... ok
+test_zero_by_zero (test_division_contract.DivisionContractTests.test_zero_by_zero) ... ok
+test_zero_divisor (test_division_contract.DivisionContractTests.test_zero_divisor) ... ok
+test_zero_numerator (test_division_contract.DivisionContractTests.test_zero_numerator) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.006s
+
+OK
+
+Exit code: 0
+
+$ python -m coverage report -m --fail-under=90
+Name               Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------
+calculator.py         55      1     10      1    97%   99
+division_case.py       2      0      0      0   100%
+--------------------------------------------------------------
+TOTAL                 57      1     10      1    97%
+
+Exit code: 0

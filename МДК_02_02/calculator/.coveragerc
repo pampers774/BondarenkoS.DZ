@@ -1,6 +1,6 @@
 [run]
 branch = True
-source = calculator
+source = calculator,division_case
 
 [report]
 show_missing = True
