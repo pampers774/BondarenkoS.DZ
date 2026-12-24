@@ -18,7 +18,7 @@
 
 [Диаграммы PNG/SVG и исходники PlantUML](МДК_02_01/диаграммы) · [Матрица критериев](МДК_02_01/00_Матрица_готовности.md)
 
-Картинки созданы локально; исходники `.puml` пока не исполнялись настоящим движком PlantUML. Проверки будильника выполнены аналитически по моделям, не на мобильном приложении. В отчётах ограничения указаны явно.
+Все восемь исходников `.puml` проверены официальным PlantUML; PNG/SVG получены настоящим движком. Проверки будильника выполнены аналитически по моделям, не на мобильном приложении. В отчётах ограничения указаны явно.
 
 ## МДК 02.02 — программирование и инструменты
 
@@ -48,10 +48,12 @@ python calculator.py
 python -m pip install -r requirements-dev.txt
 python -m flake8 .
 python -m coverage run -m unittest discover -v
-python -m coverage report -m --fail-under=80
+python -m coverage report -m --fail-under=90
 ```
 
-Локально проходят **31 тест**, линтер без замечаний, покрытие **97%** при пороге 80%. Добавлен [workflow GitHub Actions](.github/workflows/python-ci.yml), запускающий проверки при push и Pull Request в main. Фактический серверный результат смотрите по бейджу и [списку запусков](https://github.com/pampers774/BondarenkoS.DZ/actions/workflows/python-ci.yml): наличие файла не означает успешного выполнения. CI проверяет готовый калькулятор; намеренно ошибочный пример `10/before` не включается в основной прогон.
+Локально проходят **48 тестов**, линтер без замечаний, покрытие **97%** при обязательном пороге **90%**. [Workflow GitHub Actions](.github/workflows/python-ci.yml) запускает проверки при push и Pull Request в main. PR №11–15 объединены после успешных проверок без обхода защиты. [Учебный PR №16](https://github.com/pampers774/BondarenkoS.DZ/pull/16) подтвердил блокировку красного CI и закрыт без merge. Намеренно ошибочный пример `10/before` не включается в основной прогон.
+
+[Проверенный релиз v0.1.0](https://github.com/pampers774/BondarenkoS.DZ/releases/tag/v0.1.0) · [Учебный Project](https://github.com/users/pampers774/projects/1) (доступ владельцу) · [Все запуски CI](https://github.com/pampers774/BondarenkoS.DZ/actions/workflows/python-ci.yml).
 
 ## Статус и честность доказательств
 
