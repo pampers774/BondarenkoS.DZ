@@ -66,6 +66,11 @@ def show_division(a, b):
     return format_result(divide(a, b))
 
 
+def format_history(history):
+    """Сохранить текст пустой истории, порядок записей и разделитель строк."""
+    return "\n".join(history) if history else "История пуста"
+
+
 def run(input_fn=input, output_fn=print):
     """Работать в цикле; q завершает программу, h показывает историю."""
     history = []
@@ -76,7 +81,7 @@ def run(input_fn=input, output_fn=print):
             if text.lower() == "q":
                 break
             if text.lower() == "h":
-                output_fn("\n".join(history) if history else "История пуста")
+                output_fn(format_history(history))
                 continue
             a = parse_number(text)
             b = parse_number(input_fn("Второе число: "))
